@@ -1,0 +1,17 @@
+# .gitignore
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+db.sqlite3
+*.log
+
+# Node.js
+frontend/node_modules/
+frontend/build/
+.env
+.DS_Store
+
+# IDE (PyCharm specific)
+.idea/
