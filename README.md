@@ -46,7 +46,7 @@ Before you begin, ensure you have the following installed:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <YOUR_REPOSITORY_LINK>
+    git clone https://github.com/DendenCries/Software-Development-Operational-Test-.git
     cd SoftwareDevelopmentOperationalTest
     ```
 
